@@ -1,49 +1,21 @@
-<!-- <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Mana mājas lapa</title>
-  <link rel="stylesheet" href="">
-</head>
-<body>
-	<img src="shutterstock.png" alt="Programming" style="width:10%">*
-	<main>
-	  <h1>Mana mājas lapa</h1>
-	  <h2>Šeit rakstīšu jaunumus</h2>
-	  <br />
-	  <p>Latvijas Pensiju sistēmas dalībnieku asociācijas biedrs.</p>
-	  <p>Nākotnē vēlos kļūt par apdrošināšanas aģentu arī dzīvē, ne tikai pēc izglītības.</p>
-	  <p>Strādāju uz pusslodzi par programmētāju.</p>
-	  <br />
-	  <p>Hobiji: lauksaimniecības un celtniecības tehnikas vadītājs (lieku tiesības), EDM producēšana (esmu pabeidzis skaņu skolu), grāmatvedība (ceturtā kvalifikācija), amatierteātra aktieris.</p>
-	  <br />
-	  <p><a href="mailto:freelancelatvia@inbox.lv">freelancelatvia@inbox.lv</a></p>
-	  <p>*attēlam ilustratīva nozīme</p>
-	</main>
-	<script src=""></script>
-</body>
-</html> -->
-
 <!DOCTYPE html>
 <html lang="lv">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0b1020">
 
   <title>Mana mājas lapa | Personīgais portfolio</title>
+  <meta name="description" content="Programmētājs, EDM producents un topošais apdrošināšanas aģents no Latvijas. Iepazīsti manas prasmes un hobijus, un sazinies ar mani.">
+  <link rel="canonical" href="https://programming.id.lv/">
 
-  <!-- Open Graph – Facebook, WhatsApp, e-pasts -->
+  <!-- Open Graph: Facebook, WhatsApp, e-pasts -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://programming.id.lv/">
   <meta property="og:title" content="Programming.id.lv | Mans personīgais portfolio">
   <meta property="og:description" content="Iepazīsti mani! Programmētājs, EDM producents, topošais apdrošināšanas aģents un daudzpusīga personība.">
   <meta property="og:image" content="https://programming.id.lv/shutterstock.png">
-  <meta property="og:image:secure_url" content="https://programming.id.lv/shutterstock.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Programming.id.lv – personīgais portfolio">
   <meta property="og:site_name" content="Programming.id.lv">
   <meta property="og:locale" content="lv_LV">
@@ -54,470 +26,405 @@
   <meta name="twitter:description" content="Programmētājs, EDM producents, topošais apdrošināšanas aģents un daudzpusīga personība.">
   <meta name="twitter:image" content="https://programming.id.lv/shutterstock.png">
   <meta name="twitter:image:alt" content="Programming.id.lv – personīgais portfolio">
-  
+
   <link rel="icon" type="image/x-icon" href="/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
 
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+    :root {
+      --bg: #0b1020;
+      --text: #f1f5f9;
+      --muted: #a3b1c6;
+      --line: #ffffff1f;
+      --accent: #a78bfa;
+      --accent-2: #60a5fa;
     }
 
-    html {
-      scroll-behavior: smooth;
-    }
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
 
     body {
-      font-family: 'Segoe UI', sans-serif;
-      background: #0b1020;
-      color: #f1f5f9;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
       min-height: 100vh;
+      min-height: 100dvh;
       overflow-x: hidden;
     }
 
-    /* Animated background */
-
+    /* Viens maigs gaismas laukums fonā */
     body::before {
       content: "";
       position: fixed;
-      width: 500px;
-      height: 500px;
+      top: -180px;
+      left: -160px;
+      width: 520px;
+      height: 520px;
       background: #7138ff;
       filter: blur(180px);
       opacity: 0.2;
-      top: -150px;
-      left: -150px;
       z-index: -1;
+      pointer-events: none;
     }
 
-    body::after {
-      content: "";
-      position: fixed;
-      width: 400px;
-      height: 400px;
-      background: #008cff;
-      filter: blur(180px);
-      opacity: 0.15;
-      bottom: -100px;
-      right: -100px;
-      z-index: -1;
+    a { color: var(--accent-2); }
+
+    a:focus-visible,
+    .btn:focus-visible {
+      outline: 2px solid var(--accent-2);
+      outline-offset: 3px;
+      border-radius: 6px;
     }
 
-    /* Navigation */
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
 
-    nav {
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -60px;
+      background: var(--accent);
+      color: #0b1020;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      z-index: 100;
+    }
+
+    .skip-link:focus { top: 16px; }
+
+    /* Navigācija */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: #0b1020cc;
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 25px 8%;
-      border-bottom: 1px solid #ffffff12;
-      backdrop-filter: blur(15px);
+      gap: 12px 24px;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 16px 24px;
     }
 
     .logo {
-      font-size: 21px;
-      font-weight: bold;
-      color: #a78bfa;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: var(--accent);
+      text-decoration: none;
     }
 
-    nav a {
+    .nav ul {
+      display: flex;
+      gap: 22px;
+      list-style: none;
+    }
+
+    .nav ul a {
       color: #cbd5e1;
       text-decoration: none;
-      margin-left: 25px;
-      transition: 0.3s;
+      padding: 4px 0;
+      transition: color 0.2s;
     }
 
-    nav a:hover {
-      color: #a78bfa;
-    }
+    .nav ul a:hover { color: var(--accent); }
 
-    /* Main section */
-
+    /* Saturs */
     main {
-      max-width: 1050px;
-      margin: 90px auto;
-      padding: 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 64px 24px 24px;
     }
+
+    section { scroll-margin-top: 90px; }
 
     .hero {
-      text-align: center;
-      margin-bottom: 65px;
-      animation: fadeUp 1s ease;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+      margin-bottom: 80px;
     }
 
-    .profile-img {
-      width: 130px;
-      height: 130px;
+    .avatar {
+      width: 128px;
+      height: 128px;
       object-fit: cover;
       border-radius: 50%;
-      border: 3px solid #a78bfa;
+      border: 3px solid var(--accent);
       padding: 5px;
-      margin-bottom: 25px;
       box-shadow: 0 0 35px #8b5cf655;
     }
 
-    .tag {
-      display: inline-block;
-      background: #8b5cf622;
-      border: 1px solid #8b5cf655;
-      color: #c4b5fd;
-      padding: 8px 17px;
-      border-radius: 30px;
-      font-size: 13px;
-      margin-bottom: 20px;
+    h1 {
+      font-size: clamp(2.4rem, 7vw, 4rem);
+      line-height: 1.1;
+      margin-bottom: 12px;
+      color: #fff;
     }
 
-    h1 {
-      font-size: clamp(38px, 7vw, 65px);
-      margin-bottom: 15px;
-      background: linear-gradient(
-        90deg, #fff, #a78bfa, #60a5fa
-      );
-      -webkit-background-clip: text;
-      color: transparent;
+    @supports (background-clip: text) or (-webkit-background-clip: text) {
+      h1 {
+        background: linear-gradient(90deg, #fff, var(--accent), var(--accent-2));
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
     }
 
     .subtitle {
-      color: #94a3b8;
-      font-size: 20px;
-      min-height: 30px;
+      color: var(--muted);
+      font-size: clamp(1.05rem, 3vw, 1.3rem);
+      min-height: 1.6em;
     }
 
-    /* Content cards */
-
-    .section-title {
-      font-size: 27px;
-      margin-bottom: 25px;
+    h2 {
+      font-size: 1.7rem;
+      margin-bottom: 20px;
     }
 
-    .cards {
+    /* Fakti par mani */
+    .facts {
+      list-style: none;
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 20px;
-      margin-bottom: 55px;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      column-gap: 48px;
+      margin-bottom: 80px;
     }
 
-    .card {
-      background: #ffffff08;
-      border: 1px solid #ffffff15;
-      border-radius: 18px;
-      padding: 27px;
-      backdrop-filter: blur(15px);
-      transition: 0.35s;
-      opacity: 0;
-      transform: translateY(30px);
+    .facts li {
+      display: flex;
+      gap: 16px;
+      padding: 22px 0;
+      border-top: 1px solid var(--line);
     }
 
-    .card.visible {
-      opacity: 1;
-      transform: translateY(0);
+    .facts .icon {
+      font-size: 1.8rem;
+      line-height: 1.2;
     }
 
-    .card:hover {
-      transform: translateY(-8px);
-      border-color: #a78bfa;
-      background: #ffffff12;
-      box-shadow: 0 15px 40px #0004;
-    }
-
-    .card .icon {
-      font-size: 32px;
-      margin-bottom: 15px;
-    }
-
-    .card h3 {
-      margin-bottom: 12px;
+    .facts h3 {
+      font-size: 1.05rem;
       color: #c4b5fd;
+      margin-bottom: 4px;
     }
 
-    .card p {
-      color: #94a3b8;
-      line-height: 1.7;
-    }
+    .facts p { color: var(--muted); }
 
-    /* Contact */
-
+    /* Kontakti */
     .contact {
-      text-align: center;
-      padding: 45px 20px;
-      border: 1px solid #ffffff15;
-      background: linear-gradient(
-        135deg, #8b5cf622, #2563eb22
-      );
-      border-radius: 20px;
+      border-top: 1px solid var(--line);
+      padding: 48px 0 24px;
+      max-width: 620px;
     }
 
-    .contact h2 {
-      font-size: 30px;
-      margin-bottom: 15px;
-    }
+    .contact p { color: var(--muted); margin-bottom: 24px; }
 
-    .contact p {
-      color: #94a3b8;
-      margin-bottom: 25px;
-    }
-
-    .contact-btn {
+    .btn {
       display: inline-block;
       background: linear-gradient(90deg, #7c3aed, #2563eb);
-      color: white;
-      padding: 14px 30px;
+      color: #fff;
+      padding: 14px 28px;
       border-radius: 30px;
       text-decoration: none;
-      font-weight: bold;
-      transition: 0.3s;
+      font-weight: 700;
+      transition: transform 0.2s, box-shadow 0.2s;
     }
 
-    .contact-btn:hover {
-      transform: scale(1.06);
+    .btn:hover {
+      transform: scale(1.04);
       box-shadow: 0 0 25px #8b5cf688;
     }
 
+    .contact .address {
+      margin-top: 16px;
+      margin-bottom: 0;
+      font-size: 0.95rem;
+    }
+
     footer {
-      text-align: center;
-      padding: 30px;
-      color: #64748b;
-      font-size: 13px;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 32px 24px 40px;
+      color: #8b9bb0;
+      font-size: 0.85rem;
     }
-
-    /* Animations */
-
-    @keyframes fadeUp {
-      from {
-        opacity: 0;
-        transform: translateY(30px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    /* Mobile */
 
     @media (max-width: 600px) {
-      nav {
-        padding: 20px;
-        flex-direction: column;
-        gap: 15px;
-      }
+      main { padding-top: 40px; }
+      .hero { margin-bottom: 56px; gap: 24px; }
+      .nav { justify-content: center; }
+    }
 
-      nav a {
-        margin: 0 8px;
-        font-size: 14px;
-      }
-
-      main {
-        margin: 55px auto;
-      }
-
-      .subtitle {
-        font-size: 16px;
-      }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
     }
   </style>
 </head>
 
 <body>
+  <a class="skip-link" href="#saturs">Pāriet uz saturu</a>
 
-  <nav>
-    <div class="logo">Mana mājas lapa.</div>
+  <header>
+    <nav class="nav" aria-label="Galvenā navigācija">
+      <a class="logo" href="#sakums">Mana mājas lapa</a>
+      <ul>
+        <li><a href="#sakums">Sākums</a></li>
+        <li><a href="#par-mani">Par mani</a></li>
+        <li><a href="#kontakti">Kontakti</a></li>
+      </ul>
+    </nav>
+  </header>
 
-    <div>
-      <a href="#sakums">Sākums</a>
-      <a href="#par-mani">Par mani</a>
-      <a href="#kontakti">Kontakti</a>
-    </div>
-  </nav>
-
-  <main>
+  <main id="saturs">
 
     <section class="hero" id="sakums">
-
       <img
+        class="avatar"
         src="shutterstock.png"
-        alt="Programming"
-        class="profile-img"
+        width="128"
+        height="128"
+        alt="Ilustratīvs attēls par programmēšanu"
+        decoding="async"
       >
-
-      <br>
-
-      <span class="tag">PERSONĪGAIS PORTFOLIO</span>
-
-      <h1>Mana mājas lapa</h1>
-
-      <div class="subtitle">
-        <span id="typing"></span>
+      <div>
+        <h1>Mana mājas lapa</h1>
+        <p class="subtitle">
+          <span id="typing" aria-hidden="true">Programmētājs, EDM producents, nākotnes apdrošināšanas aģents</span>
+          <span class="sr-only">Programmētājs, EDM producents, nākotnes apdrošināšanas aģents un daudzpusīga personība.</span>
+        </p>
       </div>
-
     </section>
 
-    <section id="par-mani">
+    <section id="par-mani" aria-labelledby="par-mani-virsraksts">
+      <h2 id="par-mani-virsraksts">Par mani</h2>
 
-      <h2 class="section-title">👋 Par mani</h2>
-
-      <div class="cards">
-
-        <div class="card">
-          <div class="icon">💼</div>
-          <h3>Profesionālā darbība</h3>
-          <p>
-            Latvijas Pensiju sistēmas dalībnieku
-            asociācijas biedrs.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="icon">🛡️</div>
-          <h3>Nākotnes mērķi</h3>
-          <p>
-            Nākotnē vēlos kļūt par apdrošināšanas
-            aģentu arī dzīvē, ne tikai pēc izglītības.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="icon">💻</div>
-          <h3>Programmēšana</h3>
-          <p>
-            Taisu mājas lapas un ne tikai.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="icon">🚜</div>
-          <h3>Tehnika</h3>
-          <p>
-            Lauksaimniecības un celtniecības tehnikas
-            vadītājs (lieku tiesības).
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="icon">🎧</div>
-          <h3>Mūzika</h3>
-          <p>
-            EDM producēšana. Esmu pabeidzis skaņu skolu.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="icon">📊</div>
-          <h3>Grāmatvedība</h3>
-          <p>
-            Grāmatvedība – ceturtā kvalifikācija.
-          </p>
-        </div>
-
-        <div class="card">
-          <div class="icon">🎭</div>
-          <h3>Amatierteātris</h3>
-          <p>
-            Amatierteātra aktieris.
-          </p>
-        </div>
-
-      </div>
-
+      <ul class="facts">
+        <li>
+          <span class="icon" aria-hidden="true">💼</span>
+          <div>
+            <h3>Profesionālā darbība</h3>
+            <p>Latvijas Pensiju sistēmas dalībnieku asociācijas biedrs.</p>
+          </div>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">🛡️</span>
+          <div>
+            <h3>Nākotnes mērķi</h3>
+            <p>Nākotnē vēlos kļūt par apdrošināšanas aģentu arī dzīvē, ne tikai pēc izglītības.</p>
+          </div>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">💻</span>
+          <div>
+            <h3>Programmēšana</h3>
+            <p>Taisu mājas lapas un ne tikai.</p>
+          </div>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">🚜</span>
+          <div>
+            <h3>Tehnika</h3>
+            <p>Lauksaimniecības un celtniecības tehnikas vadītājs (lieku tiesības).</p>
+          </div>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">🎧</span>
+          <div>
+            <h3>Mūzika</h3>
+            <p>EDM producēšana. Esmu pabeidzis skaņu skolu.</p>
+          </div>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">📊</span>
+          <div>
+            <h3>Grāmatvedība</h3>
+            <p>Ceturtā kvalifikācija.</p>
+          </div>
+        </li>
+        <li>
+          <span class="icon" aria-hidden="true">🎭</span>
+          <div>
+            <h3>Amatierteātris</h3>
+            <p>Amatierteātra aktieris.</p>
+          </div>
+        </li>
+      </ul>
     </section>
 
-    <section class="contact" id="kontakti">
-
-      <h2>Sazināsimies!</h2>
-
-      <p>
-        Ja vēlies sazināties vai sadarboties,
-        droši raksti man.
-      </p>
-
-      <a
-        href="mailto:freelancelatvia@inbox.lv"
-        class="contact-btn"
-      >
-        ✉ Rakstīt e-pastu
-      </a>
-
+    <section class="contact" id="kontakti" aria-labelledby="kontakti-virsraksts">
+      <h2 id="kontakti-virsraksts">Sazināsimies</h2>
+      <p>Ja vēlies sazināties vai sadarboties, droši raksti man.</p>
+      <a class="btn" href="mailto:freelancelatvia@inbox.lv">Rakstīt e-pastu</a>
+      <p class="address">Vai kopē adresi: <a href="mailto:freelancelatvia@inbox.lv">freelancelatvia@inbox.lv</a></p>
     </section>
 
   </main>
 
   <footer>
-    © <span id="year"></span> Mana mājas lapa.
-    <br><br>
-    * Attēlam ilustratīva nozīme.
+    <p>© <span id="year">2026</span> Mana mājas lapa.</p>
+    <p>* Attēlam ilustratīva nozīme.</p>
   </footer>
 
   <script>
+    // Rakstīšanas efekts (izslēdzas, ja lietotājs izvēlējies mazāk kustību)
+    (function () {
+      var el = document.getElementById("typing");
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!el || reduce) return;
 
-    // Typing animation
+      var phrases = [
+        "Programmētājs 💻",
+        "EDM producents 🎧",
+        "Nākotnes apdrošināšanas aģents 🛡️",
+        "Daudzpusīga personība 🚀"
+      ].map(function (p) { return Array.from(p); }); // Array.from nelauž emoji
 
-    const phrases = [
-      "Programmētājs 💻",
-      "EDM producents 🎧",
-      "Nākotnes apdrošināšanas aģents 🛡️",
-      "Daudzpusīga personība 🚀"
-    ];
+      var phrase = 0, chars = 0, deleting = false;
 
-    let phraseIndex = 0;
-    let charIndex = 0;
-    let deleting = false;
+      function tick() {
+        var current = phrases[phrase];
+        el.textContent = current.slice(0, chars).join("");
 
-    function typeEffect() {
-      const current = phrases[phraseIndex];
-      const typing = document.getElementById("typing");
-
-      typing.textContent = current.substring(0, charIndex);
-
-      if (!deleting) {
-        charIndex++;
-
-        if (charIndex > current.length) {
+        if (!deleting && chars === current.length) {
           deleting = true;
-          setTimeout(typeEffect, 1400);
-          return;
+          return setTimeout(tick, 1400);
         }
-      } else {
-        charIndex--;
-
-        if (charIndex < 0) {
+        if (deleting && chars === 0) {
           deleting = false;
-          phraseIndex = (phraseIndex + 1) % phrases.length;
-          charIndex = 0;
+          phrase = (phrase + 1) % phrases.length;
+          return setTimeout(tick, 400);
         }
+
+        chars += deleting ? -1 : 1;
+        setTimeout(tick, deleting ? 45 : 90);
       }
 
-      setTimeout(typeEffect, deleting ? 45 : 90);
-    }
+      tick();
+    })();
 
-    typeEffect();
-
-    // Scroll reveal animation
-
-    const observer = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
-          observer.unobserve(entry.target);
-        }
-      });
-    }, {
-      threshold: 0.15
-    });
-
-    document.querySelectorAll(".card").forEach(card => {
-      observer.observe(card);
-    });
-
-    // Dynamic year
-
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-
+    // Gads kājenē
+    document.getElementById("year").textContent = new Date().getFullYear();
   </script>
-
 </body>
 </html>
-
