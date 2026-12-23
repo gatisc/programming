@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b1020">
+  <title>Il mio sito | Portfolio personale</title>
+  <meta name="description" content="Programmatore, produttore EDM e futuro agente assicurativo dalla Lettonia. Scopri le mie competenze e i miei hobby e contattami.">
+  <link rel="canonical" href="https://programming.id.lv/it/">
+  <link rel="alternate" hreflang="lv" href="https://programming.id.lv/">
+  <link rel="alternate" hreflang="ru" href="https://programming.id.lv/ru/">
+  <link rel="alternate" hreflang="en" href="https://programming.id.lv/en/">
+  <link rel="alternate" hreflang="lt" href="https://programming.id.lv/lt/">
+  <link rel="alternate" hreflang="it" href="https://programming.id.lv/it/">
+  <link rel="alternate" hreflang="et" href="https://programming.id.lv/et/">
+  <link rel="alternate" hreflang="x-default" href="https://programming.id.lv/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://programming.id.lv/it/">
+  <meta property="og:title" content="Programming.id.lv | Il mio portfolio personale">
+  <meta property="og:description" content="Piacere di conoscerti! Programmatore, produttore EDM, futuro agente assicurativo e personalità poliedrica.">
+  <meta property="og:image" content="https://programming.id.lv/shutterstock.png">
+  <meta property="og:image:alt" content="Programming.id.lv – portfolio personale">
+  <meta property="og:site_name" content="Programming.id.lv">
+  <meta property="og:locale" content="it_IT">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Programming.id.lv | Il mio portfolio personale">
+  <meta name="twitter:description" content="Programmatore, produttore EDM, futuro agente assicurativo e personalità poliedrica.">
+  <meta name="twitter:image" content="https://programming.id.lv/shutterstock.png">
+  <meta name="twitter:image:alt" content="Programming.id.lv – portfolio personale">
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+  <style>
+    :root{--bg:#0b1020;--text:#f1f5f9;--muted:#a3b1c6;--line:#ffffff1f;--accent:#a78bfa;--accent-2:#60a5fa}
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh;min-height:100dvh;overflow-x:hidden}
+    body::before{content:"";position:fixed;top:-180px;left:-160px;width:520px;height:520px;background:#7138ff;filter:blur(180px);opacity:.2;z-index:-1;pointer-events:none}
+    a{color:var(--accent-2)}
+    a:focus-visible,.btn:focus-visible{outline:2px solid var(--accent-2);outline-offset:3px;border-radius:6px}
+    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    .skip-link{position:absolute;left:16px;top:-60px;background:var(--accent);color:#0b1020;padding:10px 16px;border-radius:8px;font-weight:600;text-decoration:none;z-index:100}
+    .skip-link:focus{top:16px}
+    header{position:sticky;top:0;z-index:10;background:#0b1020cc;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:12px 24px;flex-wrap:wrap;max-width:1000px;margin:0 auto;padding:16px 24px}
+    .logo{font-weight:700;font-size:1.15rem;color:var(--accent);text-decoration:none}
+    .nav ul{display:flex;gap:22px;list-style:none}
+    .nav ul a{color:#cbd5e1;text-decoration:none;padding:4px 0;transition:color .2s}
+    .nav ul a:hover{color:var(--accent)}
+    main{max-width:1000px;margin:0 auto;padding:64px 24px 24px}
+    section{scroll-margin-top:90px}
+    .hero{display:flex;align-items:center;gap:32px;flex-wrap:wrap;margin-bottom:80px}
+    .avatar{width:128px;height:128px;object-fit:cover;border-radius:50%;border:3px solid var(--accent);padding:5px;box-shadow:0 0 35px #8b5cf655}
+    h1{font-size:clamp(2.4rem,7vw,4rem);line-height:1.1;margin-bottom:12px;color:#fff}
+    @supports (background-clip:text) or (-webkit-background-clip:text){h1{background:linear-gradient(90deg,#fff,var(--accent),var(--accent-2));-webkit-background-clip:text;background-clip:text;color:transparent}}
+    .subtitle{color:var(--muted);font-size:clamp(1.05rem,3vw,1.3rem);min-height:1.6em}
+    h2{font-size:1.7rem;margin-bottom:20px}
+    .facts{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));column-gap:48px;margin-bottom:80px}
+    .facts li{display:flex;gap:16px;padding:22px 0;border-top:1px solid var(--line)}
+    .facts .icon{font-size:1.8rem;line-height:1.2}
+    .facts h3{font-size:1.05rem;color:#c4b5fd;margin-bottom:4px}
+    .facts p{color:var(--muted)}
+    .contact{border-top:1px solid var(--line);padding:48px 0 24px;max-width:620px}
+    .contact p{color:var(--muted);margin-bottom:24px}
+    .btn{display:inline-block;background:linear-gradient(90deg,#7c3aed,#2563eb);color:#fff;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:700;transition:transform .2s,box-shadow .2s}
+    .btn:hover{transform:scale(1.04);box-shadow:0 0 25px #8b5cf688}
+    .contact .address{margin-top:16px;margin-bottom:0;font-size:.95rem}
+    footer{max-width:1000px;margin:0 auto;padding:32px 24px 40px;color:#8b9bb0;font-size:.85rem}
+    @media (max-width:600px){main{padding-top:40px}.hero{margin-bottom:56px;gap:24px}.nav{justify-content:center}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+      .lang { position: relative; }
+    .lang summary { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; list-style: none; }
+    .lang summary::-webkit-details-marker { display: none; }
+    .lang summary::after { content: "▾"; color: var(--muted); line-height: 1; }
+    .lang[open] summary::after { content: "▴"; }
+    .lang summary:focus-visible { outline: 2px solid var(--accent-2); outline-offset: 3px; }
+    .nav .lang ul { position: absolute; right: 0; top: calc(100% + 8px); flex-direction: column; gap: 2px; min-width: 170px; padding: 6px; background: #141b31; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 30px #0008; }
+    .nav .lang a { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; }
+    .nav .lang a:hover, .nav .lang a[aria-current] { background: #ffffff14; }
+    .flag { width: 24px; height: 16px; border-radius: 2px; flex: none; }
+    @media (max-width: 600px) { section { scroll-margin-top: 130px; } }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#saturs">Vai al contenuto</a>
+  <header>
+    <nav class="nav" aria-label="Navigazione principale">
+      <a class="logo" href="#sakums">Il mio sito</a>
+      <ul>
+        <li><a href="#sakums">Home</a></li>
+        <li><a href="#par-mani">Chi sono</a></li>
+        <li><a href="#kontakti">Contatti</a></li>
+      </ul>
+      <details class="lang">
+        <summary aria-label="Lingua: Italiano" title="Lingua"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect x="0" y="0" width="10" height="20" fill="#009246"/><rect x="10" y="0" width="10" height="20" fill="#fff"/><rect x="20" y="0" width="10" height="20" fill="#ce2b37"/></svg></summary>
+        <ul>
+        <li><a href="/" hreflang="lv" lang="lv"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect x="0" y="0" width="30" height="20" fill="#9e3039"/><rect x="0" y="8" width="30" height="4" fill="#fff"/></svg>Latviešu</a></li>
+        <li><a href="/ru/" hreflang="ru" lang="ru"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect x="0" y="0" width="30" height="20" fill="#fff"/><rect x="0" y="6.67" width="30" height="6.67" fill="#0039a6"/><rect x="0" y="13.33" width="30" height="6.67" fill="#d52b1e"/></svg>Русский</a></li>
+        <li><a href="/en/" hreflang="en" lang="en"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect x="0" y="0" width="30" height="20" fill="#012169"/><path d="M0 0L30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0L30 20M30 0L0 20" stroke="#c8102e" stroke-width="1.5"/><path d="M15 0V20M0 10H30" stroke="#fff" stroke-width="6.5"/><path d="M15 0V20M0 10H30" stroke="#c8102e" stroke-width="4"/></svg>English</a></li>
+        <li><a href="/lt/" hreflang="lt" lang="lt"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect x="0" y="0" width="30" height="20" fill="#fdb913"/><rect x="0" y="6.67" width="30" height="6.67" fill="#006a44"/><rect x="0" y="13.33" width="30" height="6.67" fill="#c1272d"/></svg>Lietuvių</a></li>
+        <li><a href="/it/" hreflang="it" lang="it" aria-current="page"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect x="0" y="0" width="10" height="20" fill="#009246"/><rect x="10" y="0" width="10" height="20" fill="#fff"/><rect x="20" y="0" width="10" height="20" fill="#ce2b37"/></svg>Italiano</a></li>
+        <li><a href="/et/" hreflang="et" lang="et"><svg class="flag" viewBox="0 0 30 20" aria-hidden="true"><rect x="0" y="0" width="30" height="20" fill="#0072ce"/><rect x="0" y="6.67" width="30" height="6.67" fill="#000"/><rect x="0" y="13.33" width="30" height="6.67" fill="#fff"/></svg>Eesti</a></li>
+      </ul>
+      </details>
+    </nav>
+  </header>
+  <main id="saturs">
+    <section class="hero" id="sakums">
+      <img class="avatar" src="/shutterstock.png" width="128" height="128" alt="Immagine illustrativa sulla programmazione" decoding="async">
+      <div>
+        <h1>Il mio sito</h1>
+        <p class="subtitle">
+          <span id="typing" aria-hidden="true">Programmatore, produttore EDM, futuro agente assicurativo</span>
+          <span class="sr-only">Programmatore, produttore EDM, futuro agente assicurativo e personalità poliedrica.</span>
+        </p>
+      </div>
+    </section>
+    <section id="par-mani" aria-labelledby="par-mani-virsraksts">
+      <h2 id="par-mani-virsraksts">Chi sono</h2>
+      <ul class="facts">
+        <li><span class="icon" aria-hidden="true">💼</span><div><h3>Attività professionale</h3><p>Membro dell’Associazione lettone dei partecipanti al sistema pensionistico.</p></div></li>
+        <li><span class="icon" aria-hidden="true">🛡️</span><div><h3>Obiettivi futuri</h3><p>In futuro voglio lavorare davvero come agente assicurativo, non solo averne il titolo di studio.</p></div></li>
+        <li><span class="icon" aria-hidden="true">💻</span><div><h3>Programmazione</h3><p>Realizzo siti web e non solo.</p></div></li>
+        <li><span class="icon" aria-hidden="true">🚜</span><div><h3>Macchinari</h3><p>Operatore di macchine agricole ed edili (sto prendendo la patente).</p></div></li>
+        <li><span class="icon" aria-hidden="true">🎧</span><div><h3>Musica</h3><p>Produzione EDM. Ho completato una scuola di audio.</p></div></li>
+        <li><span class="icon" aria-hidden="true">📊</span><div><h3>Contabilità</h3><p>Qualifica di terzo livello.</p></div></li>
+        <li><span class="icon" aria-hidden="true">🎭</span><div><h3>Teatro amatoriale</h3><p>Attore di teatro amatoriale.</p></div></li>
+      </ul>
+    </section>
+    <section class="contact" id="kontakti" aria-labelledby="kontakti-virsraksts">
+      <h2 id="kontakti-virsraksts">Restiamo in contatto</h2>
+      <p>Se vuoi contattarmi o collaborare, scrivimi pure.</p>
+      <a class="btn" href="mailto:freelancelatvia@inbox.lv">Scrivi un’e-mail</a>
+      <p class="address">Oppure copia l’indirizzo: <a href="mailto:freelancelatvia@inbox.lv">freelancelatvia@inbox.lv</a></p>
+    </section>
+  </main>
+  <footer>
+    <p>© <span id="year">2026</span> Il mio sito.</p>
+    <p>* Immagine a scopo illustrativo.</p>
+  </footer>
+  <script>
+    (function () {
+      var el = document.getElementById("typing");
+      var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!el || reduce) return;
+      var phrases = ["Programmatore 💻", "Produttore EDM 🎧", "Futuro agente assicurativo 🛡️", "Personalità poliedrica 🚀"]
+        .map(function (p) { return Array.from(p); });
+      var phrase = 0, chars = 0, deleting = false;
+      function tick() {
+        var current = phrases[phrase];
+        el.textContent = current.slice(0, chars).join("");
+        if (!deleting && chars === current.length) { deleting = true; return setTimeout(tick, 1400); }
+        if (deleting && chars === 0) { deleting = false; phrase = (phrase + 1) % phrases.length; return setTimeout(tick, 400); }
+        chars += deleting ? -1 : 1;
+        setTimeout(tick, deleting ? 45 : 90);
+      }
+      tick();
+    })();
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script>
+    (function () {
+      var d = document.querySelector(".lang");
+      document.addEventListener("click", function (e) { if (!d.contains(e.target)) d.open = false; });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && d.open) { d.open = false; d.querySelector("summary").focus(); }
+      });
+    })();
+  </script>
+</body>
+</html>
